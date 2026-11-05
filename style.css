@@ -1,0 +1,122 @@
+*{
+    /*Makes the boxes behave correctly */
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(246, 231, 255);
+    color:rgb(53, 109, 111);
+
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+main {
+    /* Small width + margin: auto will center */
+    width: 640px;
+    margin: 24px auto;
+padding: 32px;
+    background-color: rgb(237, 202, 255);
+    border-radius: 16px;
+}
+
+header {
+    border-bottom: 1px solid white;
+}
+
+header.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: aquamarine;
+}
+
+header h1 {
+    margin: 8px 0;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 0;
+
+}
+
+.menu a {
+    color: cadetblue;
+    text-decoration: none;
+}
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.canvas {
+    display: grid;
+    place-items: center;
+
+    background-color: azure;
+    border-radius: 12px;
+    margin: 24px auto;
+    width: 540px;
+    height: 400px;
+}
+
+/** TRAFFIC LIGHTS **/
+
+.traffic-lights .base {
+background-color: rgb(3, 3, 3);
+
+width: 100px;
+height: 16px;
+margin: auto;
+
+border-radius: 0 0 8px 8px;
+}
+
+.traffic-lights .pole {
+    width: 24px;
+    height: 65px;
+    background-color: black;
+    margin: auto;
+}
+
+.traffic-lights .housing {
+background-color: black;
+border: 5px solid black;
+border-radius: 20px;
+
+padding: 24px;
+display: flex;
+gap: 16px;
+
+}
+
+.traffic-lights .light {
+    width: 66px;
+    aspect-ratio: 1 / 1; /* make it square 1:1 */
+
+    border: 5px solid black;
+    border-radius: 100%;
+    background-color: rgb(20, 220, 50);
+}
+
+.traffic-lights .light-2 {
+    width: 66px;
+    aspect-ratio: 1 / 1; /* make it square 1:1 */
+
+    border: 5px solid black;
+    border-radius: 100%;
+    background-color: rgb(220, 193, 20);
+}
+
+.traffic-lights .light-3 {
+    width: 66px;
+    aspect-ratio: 1 / 1; /* make it square 1:1 */
+
+    border: 5px solid black;
+    border-radius: 100%;
+    background-color: crimson;
+}
